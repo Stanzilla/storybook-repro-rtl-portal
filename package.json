@@ -1,0 +1,25 @@
+{
+  "name": "storybook-repro-rtl-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "test": "vitest run --project storybook"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-vitest": "11.1.2",
+    "@storybook/react-vite": "11.1.2",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@vitest/browser-playwright": "5.1.2",
+    "playwright": "^1.50.0",
+    "storybook": "11.1.2",
+    "storybook-addon-rtl": "4.0.0",
+    "typescript": "^5.9.3",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
